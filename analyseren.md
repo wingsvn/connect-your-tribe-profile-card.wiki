@@ -1,5 +1,5 @@
 
-# profile card with node
+# profile card with node (1)
 Deze sprint gaan we aan de slag met nodejs (server), rest API's en JSON.
 
 Hiervoor heb ik als eerst Node 20.11.0 LTS geïnstalleerd. Vervolgens heb ik dit project geforkt en geopend in Visual Studio Code.
