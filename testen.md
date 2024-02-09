@@ -5,3 +5,11 @@ Ik heb mijn visitekaartje getest door:
 
 
 # profile card with REST API and JSON (2)
+
+## html validator
+
+<img width="822" alt="image" src="https://github.com/wingsvn/connect-your-tribe-profile-card/assets/144009709/b1400b06-af39-4707-a1c0-78c53d89a931">
+
+## lighthouse test
+
+<img width="837" alt="image" src="https://github.com/wingsvn/connect-your-tribe-profile-card/assets/144009709/9673a7b5-d95c-4610-9422-48866f59c279">
