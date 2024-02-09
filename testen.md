@@ -13,3 +13,5 @@ Ik heb mijn visitekaartje getest door:
 ## lighthouse test
 
 <img width="837" alt="image" src="https://github.com/wingsvn/connect-your-tribe-profile-card/assets/144009709/9673a7b5-d95c-4610-9422-48866f59c279">
+
+Voor de interactie heb ik ```:has()``` gebruikt, deze werkt wel op google, maar niet op safari. 
