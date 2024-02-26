@@ -17,3 +17,16 @@ oplossing: een ander element gebruiken ipv ```<section>```, bijv een ```<div>```
 <img width="837" alt="image" src="https://github.com/wingsvn/connect-your-tribe-profile-card/assets/144009709/9673a7b5-d95c-4610-9422-48866f59c279">
 
 Voor de interactie heb ik ```:has()``` gebruikt, deze werkt wel op google, maar niet op safari. 
+
+
+# code/design review (3)
+
+Ik heb met een aantal klasgenoten een code/design review gedaan. Dit is de feedback dat ik heb ingeschoten bij hun.
+
+<img width="677" alt="Scherm­afbeelding 2024-02-26 om 01 28 14" src="https://github.com/wingsvn/connect-your-tribe-profile-card/assets/144009709/ffe526a1-5f1f-450d-b66f-af6be4d84763">
+
+<img width="679" alt="Scherm­afbeelding 2024-02-26 om 01 27 36" src="https://github.com/wingsvn/connect-your-tribe-profile-card/assets/144009709/075b6ce1-3f21-4a97-a967-316a800f2169">
+
+<img width="684" alt="Scherm­afbeelding 2024-02-26 om 01 26 42" src="https://github.com/wingsvn/connect-your-tribe-profile-card/assets/144009709/d84585d0-30ad-46c2-83d3-1fd5f1c5fef5">
+
+
