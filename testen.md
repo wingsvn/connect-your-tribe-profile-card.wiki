@@ -29,4 +29,9 @@ Ik heb met een aantal klasgenoten een code/design review gedaan. Dit is de feedb
 
 <img width="684" alt="Scherm­afbeelding 2024-02-26 om 01 26 42" src="https://github.com/wingsvn/connect-your-tribe-profile-card/assets/144009709/d84585d0-30ad-46c2-83d3-1fd5f1c5fef5">
 
+En hieronder de issues die ik ingeschoten heb gekregen.
+<img width="949" alt="image" src="https://github.com/wingsvn/connect-your-tribe-profile-card/assets/144009709/89b9e8e9-593b-41b1-a8ee-9df19309c906">
+
+
+
 
